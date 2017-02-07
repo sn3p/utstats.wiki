@@ -19,14 +19,14 @@ You can fix it by removing the `ONLY_FULL_GROUP_BY` SQL Mode in your MySQL confi
 
 ```ini
 [mysqld]
-sql_mode="TRADITIONAL"
+sql_mode=""
 ```
 
 Or by executing the following SQL statements:
 
 ```mysql
-SET GLOBAL sql_mode='TRADITIONAL';
-SET SESSION sql_mode='TRADITIONAL';
+SET GLOBAL sql_mode='';
+SET SESSION sql_mode='';
 ```
 
 To determine the current `sql_mode` value, use the following statements:
