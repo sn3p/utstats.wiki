@@ -40,8 +40,7 @@ SELECT @@SESSION.sql_mode;
 
 > ### Incorrect integer value: '' for column 'team' at row 1
 
-Errors similar to this are caused by the [`STRICT_TRANS_TABLES`](https://dev.mysql.com/doc/refman/5.7/en/sql-mode.html#sqlmode_strict_trans_tables) SQL Mode. If you encounter this please [file an issue](https://github.com/sn3p/utstats/issues).  
-You can fix it by removing the `STRICT_TRANS_TABLES` SQL Mode in your MySQL config. See the [this error](#expression-1-of-select-list-is-not-in-group-by-clause-and-contains-nonaggregated-column-utstatsuts_playergamescore-which-is-not-functionally-dependent-on-columns-in-group-by-clause-this-is-incompatible-with-sql_modeonly_full_group_by) how to do this.
+Errors similar to this are caused by the [`STRICT_ALL_TABLES`](https://dev.mysql.com/doc/refman/5.7/en/sql-mode.html#sqlmode_strict_all_tables) or [`STRICT_TRANS_TABLES`](https://dev.mysql.com/doc/refman/5.7/en/sql-mode.html#sqlmode_strict_trans_tables) SQL Mode. If you encounter this please [file an issue](https://github.com/sn3p/utstats/issues). You can fix it by disabling SQL Strict Mode. See the [this error](#expression-1-of-select-list-is-not-in-group-by-clause-and-contains-nonaggregated-column-utstatsuts_playergamescore-which-is-not-functionally-dependent-on-columns-in-group-by-clause-this-is-incompatible-with-sql_modeonly_full_group_by) how to do this.
 
 ## Still Having a Problem?
 Check the [UTStats Forums on unrealadmin.org](http://www.unrealadmin.org/forums/forumdisplay.php?f=174)  
